@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/fashion_mnist_raw/
+data/feature_cache/
+.venv/
+venv/
+*.egg-info/
+part2_extract.log
