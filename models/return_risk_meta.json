@@ -1,0 +1,29 @@
+{
+  "t_star_rf": 0.46,
+  "test_roc_auc": 0.6142861094317404,
+  "best_cv_roc_auc": 0.6178362757711738,
+  "best_params": {
+    "clf__max_depth": 6,
+    "clf__n_estimators": 100
+  },
+  "feature_names": [
+    "price_inr",
+    "discount_pct",
+    "customer_tenure_days",
+    "num_previous_orders",
+    "num_previous_returns",
+    "delivery_distance_km",
+    "delivery_days",
+    "is_weekend_order",
+    "rating_given",
+    "product_category_Apparel",
+    "product_category_Beauty",
+    "product_category_Electronics",
+    "product_category_Footwear",
+    "product_category_Home",
+    "payment_method_COD",
+    "payment_method_Prepaid_Card",
+    "payment_method_Prepaid_UPI",
+    "payment_method_Wallet"
+  ]
+}

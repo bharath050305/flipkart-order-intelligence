@@ -1,0 +1,46 @@
+{
+  "test_accuracy": 0.9072999954223633,
+  "feature_extraction_val_acc": 0.9133999943733215,
+  "fine_tuned": false,
+  "fine_tune_val_acc": null,
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "input_size": 224,
+  "sample_images": [
+    "00_bag.png",
+    "01_ankle_boot.png",
+    "02_sneaker.png",
+    "03_coat.png",
+    "04_shirt.png",
+    "05_pullover.png",
+    "06_t-shirt_top.png",
+    "07_dress.png"
+  ],
+  "top_confusion_pairs": [
+    [
+      "Shirt",
+      "T-shirt/top",
+      207
+    ],
+    [
+      "Shirt",
+      "Coat",
+      129
+    ],
+    [
+      "Shirt",
+      "Pullover",
+      94
+    ]
+  ]
+}

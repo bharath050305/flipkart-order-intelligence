@@ -1,0 +1,120 @@
+{
+  "rows": [
+    {
+      "query": "How many days do I have to return a t-shirt I ordered?",
+      "relevant_docs": [
+        "return_window_apparel_footwear"
+      ],
+      "retrieved_docs_top3": [
+        "return_window_apparel_footwear",
+        "return_window_beauty",
+        "return_window_home"
+      ],
+      "hits": [
+        "return_window_apparel_footwear"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "I paid with cash on delivery, when will my refund arrive?",
+      "relevant_docs": [
+        "cod_refund_timeline"
+      ],
+      "retrieved_docs_top3": [
+        "cod_refund_timeline",
+        "prepaid_refund_timeline",
+        "return_window_apparel_footwear"
+      ],
+      "hits": [
+        "cod_refund_timeline"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "How long will delivery take to my village pin code?",
+      "relevant_docs": [
+        "delivery_sla_nonmetro"
+      ],
+      "retrieved_docs_top3": [
+        "delivery_sla_nonmetro",
+        "reverse_pickup_eligibility",
+        "delivery_sla_metro"
+      ],
+      "hits": [
+        "delivery_sla_nonmetro"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "Will Flipkart pick up my return item from my home, or do I have to ship it myself?",
+      "relevant_docs": [
+        "reverse_pickup_eligibility"
+      ],
+      "retrieved_docs_top3": [
+        "reverse_pickup_eligibility",
+        "return_window_home",
+        "warranty_electronics"
+      ],
+      "hits": [
+        "reverse_pickup_eligibility"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "Can I still return my laptop 20 days after it was delivered?",
+      "relevant_docs": [
+        "return_window_electronics"
+      ],
+      "retrieved_docs_top3": [
+        "return_window_electronics",
+        "return_window_home",
+        "return_window_apparel_footwear"
+      ],
+      "hits": [
+        "return_window_electronics"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "Can I exchange my shoes for a bigger size, and how long do I have to do it?",
+      "relevant_docs": [
+        "exchange_policy",
+        "return_window_apparel_footwear"
+      ],
+      "retrieved_docs_top3": [
+        "exchange_policy",
+        "return_window_apparel_footwear",
+        "return_window_beauty"
+      ],
+      "hits": [
+        "exchange_policy",
+        "return_window_apparel_footwear"
+      ],
+      "precision_at_3": 0.6666666666666666,
+      "recall_at_3": 1.0
+    },
+    {
+      "query": "My blender arrived broken, what should I do?",
+      "relevant_docs": [
+        "damaged_or_wrong_item"
+      ],
+      "retrieved_docs_top3": [
+        "damaged_or_wrong_item",
+        "return_window_beauty",
+        "return_window_home"
+      ],
+      "hits": [
+        "damaged_or_wrong_item"
+      ],
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0
+    }
+  ],
+  "avg_precision_at_3": 0.38095238095238093,
+  "avg_recall_at_3": 1.0
+}
